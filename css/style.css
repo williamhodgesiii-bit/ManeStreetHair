@@ -932,6 +932,10 @@ p:last-child { margin-bottom: 0; }
   margin: 0 auto;
 }
 
+.team-grid > .team-card:last-child:nth-child(3n+1) {
+  grid-column: 2; /* center a lone card on the last row */
+}
+
 .team-grid--single {
   grid-template-columns: 220px;
   justify-content: center;
@@ -1543,6 +1547,7 @@ p:last-child { margin-bottom: 0; }
     grid-template-columns: repeat(2, 1fr);
     gap: 1rem;
   }
+  .team-grid > .team-card:last-child:nth-child(3n+1) { grid-column: auto; }
   .team-card__photo { margin-bottom: 0.6rem; }
   .team-card__name { font-size: 0.58rem; letter-spacing: 2px; }
   .team-card__role { font-size: 0.65rem; }
